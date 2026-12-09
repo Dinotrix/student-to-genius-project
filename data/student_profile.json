@@ -8,7 +8,11 @@
         "creativity": 9,
         "perseverance": 20
     },
-    "achievements": [],
+    "achievements": [
+        "Светлая голова",
+        "Железная воля",
+        "Первый шаг к гениальности"
+    ],
     "diary": [],
     "xp_table": {
         "1": 100,
