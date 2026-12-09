@@ -1,11 +1,11 @@
 {
     "name": "Алексей",
     "age": 19,
-    "level": 1,
-    "xp": 130,
+    "level": 7,
+    "xp": 639,
     "stats": {
-        "intelligence": 22,
-        "creativity": 13,
+        "intelligence": 55,
+        "creativity": 21,
         "perseverance": 16
     },
     "achievements": [
