@@ -119,5 +119,7 @@
         "xp_bonus": 250
     },
     "genius_index": 824,
-    "genius_rank": "Талантливый Исследователь"
+    "genius_rank": "Талантливый Исследователь",
+    "closest_great_mind": "Ада Лавлейс",
+    "similarity_to_great_mind": 93.4
 }
