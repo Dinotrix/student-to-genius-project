@@ -4,7 +4,7 @@
     "level": 7,
     "xp": 639,
     "stats": {
-        "intelligence": 55,
+        "intelligence": 58,
         "creativity": 21,
         "perseverance": 16
     },
@@ -93,5 +93,12 @@
         "Системный дизайн",
         "Стать Гением"
     ],
-    "shortest_path_cost": 14
+    "shortest_path_cost": 14,
+    "inventory": [
+        "Ноутбук",
+        "Книга по алгоритмам",
+        "Графический планшет",
+        "Термос с кофе",
+        "Оптоволокно 1 Гбит/с"
+    ]
 }
