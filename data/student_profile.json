@@ -4,9 +4,9 @@
     "level": 1,
     "xp": 0,
     "stats": {
-        "intelligence": 10,
-        "creativity": 7,
-        "perseverance": 8
+        "intelligence": 18,
+        "creativity": 9,
+        "perseverance": 20
     },
     "achievements": [],
     "diary": [],
@@ -21,5 +21,6 @@
         "8": 2263,
         "9": 2700,
         "10": 3162
-    }
+    },
+    "starting_talent": "Железная дисциплина (+2 к Упорству)"
 }
