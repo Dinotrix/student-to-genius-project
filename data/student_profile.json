@@ -38,5 +38,6 @@
     },
     "starting_talent": "Железная дисциплина (+2 к Упорству)",
     "specialization": "Программист",
-    "xp_multiplier": 1.25
+    "xp_multiplier": 1.25,
+    "genius_potential": 100
 }
