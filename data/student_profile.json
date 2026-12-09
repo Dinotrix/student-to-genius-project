@@ -4,9 +4,9 @@
     "level": 1,
     "xp": 0,
     "stats": {
-        "intelligence": 5,
-        "creativity": 5,
-        "perseverance": 5
+        "intelligence": 10,
+        "creativity": 7,
+        "perseverance": 8
     },
     "achievements": [],
     "diary": [],
