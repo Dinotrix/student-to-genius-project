@@ -2,7 +2,7 @@
     "name": "Алексей",
     "age": 19,
     "level": 7,
-    "xp": 639,
+    "xp": 889,
     "stats": {
         "intelligence": 58,
         "creativity": 21,
@@ -111,5 +111,11 @@
         ],
         "dominant_strength": "intelligence",
         "complexity": 142
+    },
+    "defense_result": {
+        "passed_questions": 3,
+        "total_questions": 3,
+        "grade": "Отлично (5/5)",
+        "xp_bonus": 250
     }
 }
