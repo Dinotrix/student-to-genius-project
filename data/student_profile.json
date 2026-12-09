@@ -42,5 +42,6 @@
     "genius_potential": 100,
     "statuses": [
         "Стабильное состояние"
-    ]
+    ],
+    "daily_study_hours": 6
 }
